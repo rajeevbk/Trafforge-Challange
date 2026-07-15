@@ -9,6 +9,12 @@
     "lint": "next lint"
   },
   "dependencies": {
+<<<<<<< Updated upstream
+=======
+    "@napi-rs/canvas": "^0.1.80",
+    "@prisma/client": "^5.22.0",
+    "bcryptjs": "^3.0.3",
+>>>>>>> Stashed changes
     "date-fns": "^4.4.0",
     "next": "14.2.35",
     "openai": "^6.47.0",
